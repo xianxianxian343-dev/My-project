@@ -16,7 +16,7 @@ public class GameManager : MonoBehaviour
         Instance = this;
         Time.timeScale = 1f; // 安全保险：每次进入场景确保时间流速正常
 
-        Application.targetFrameRate = 60; // 全局帧率设置归总管负责
+        Application.targetFrameRate = 120; // 全局帧率设置归总管负责
         // 【新增】一进入游戏场景，就从本地读取玩家在设置里调好的音量
         float savedVolume = PlayerPrefs.GetFloat(SettingsManager.VOLUME_KEY, 1f);
         AudioListener.volume = savedVolume;

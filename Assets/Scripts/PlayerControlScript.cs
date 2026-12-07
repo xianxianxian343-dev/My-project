@@ -148,8 +148,9 @@ public class PlayerControlScript : MonoBehaviour
         // 吃到金币，销毁金币，并向 GameManager 汇报！
         if (other.CompareTag("Enemy"))
         {
-            Destroy(other.gameObject);
+            
             GameManager.Instance.AddCoin(other.transform.position);
+            other.gameObject.SetActive(false);
         }
     }
 }
