@@ -34,7 +34,7 @@ public class EffectManager : MonoBehaviour
         }
     }
 
-    // 统一创建新特效的方法（顺便设为当前物体的子物体，保持 Hierarchy 面板整洁）
+    // 统一创建新特效的方法（顺便设为当前物体的子物体，保持 Hierarchy 面板整洁）//
     private ParticleSystem CreateNewEffect()
     {
         GameObject obj = Instantiate(coinEffectPrefab, transform);
