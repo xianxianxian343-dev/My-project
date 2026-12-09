@@ -23,7 +23,7 @@ public class EffectManager : MonoBehaviour
     {
         if (coinEffectPrefab == null) return;
 
-        // 开局预热：一次性生成 8 个特效隐藏待命，避免跑酷途中临时创建
+        // 开局预热：一次性生成 8 个特效隐藏待命，避免跑酷途中临时创建//
         for (int i = 0; i < initialPoolSize; i++)
         {
             ParticleSystem ps = CreateNewEffect();
